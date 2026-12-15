@@ -3,7 +3,7 @@
 
 package:
   name: r-v8
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 83c3f29be906e44b4e0941a126cabf0c91892f43caee56e5406f3c474bb08e7c
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
